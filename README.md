@@ -19,17 +19,20 @@ Exploratory data analysis and sales prediction on e-commerce transaction data (`
 - **Return & Cancellation Rates by Category:** Highest in **Stationery** (8.55%) and **Gaming** (8.24%), and lowest in **Wearables** (7.36%) and **Home Office** (7.59%).
 - **Customer Segments:** Return and cancellation rates are fairly consistent across **Regular** (8.17%), **VIP** (7.91%), and **New** (7.80%) customers.
 
-*(Add your saved chart files here once exported from your notebook, e.g.:)*
-- `![Actual vs. Predicted Sales](images/actual_vs_predicted.png)`
-- `![Return & Cancellation Rate by Category](images/category_return_cancel_rate.png)`
 
 ##Graphs
-![Actual vs. Predicted Sales] (actual_vs_predicted_sales.png)
-![top_factors_driving_revenue] (top_factors_driving_revenue.png)
-![trending_vs_flop_products] (trending_vs_flop_products.png)
-![average_smart_discount_by_customer_segment] (average_smart_discount_by_customer_segment.png)
-![return_and_cancellation_rate_by_category] (return_and_cancellation_rate_by_category.png)
-![product_category_quantity_by_customer_segment_and_age_group] (product_category_quantity_by_customer_segment_and_age_group.png)
+
+- `![Actual vs. Predicted Sales] (actual_vs_predicted_sales.png)`
+- `![top_factors_driving_revenue] (top_factors_driving_revenue.png)`
+- `![trending_vs_flop_products] (trending_vs_flop_products.png)`
+- `![average_smart_discount_by_customer_segment] (average_smart_discount_by_customer_segment.png)`
+- `![return_and_cancellation_rate_by_category] (return_and_cancellation_rate_by_category.png)`
+- `![product_category_quantity_by_customer_segment_and_age_group] (product_category_quantity_by_customer_segment_and_age_group.png)`
+
+
+
+
+
 
 
 ## Project Structure
