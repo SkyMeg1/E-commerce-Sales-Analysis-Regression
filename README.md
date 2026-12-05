@@ -25,6 +25,12 @@ Exploratory data analysis and sales prediction on e-commerce transaction data (`
 
 ##Graphs
 ![Actual vs. Predicted Sales] (actual_vs_predicted_sales.png)
+![top_factors_driving_revenue] (top_factors_driving_revenue.png)
+![trending_vs_flop_products] (trending_vs_flop_products.png)
+![average_smart_discount_by_customer_segment] (average_smart_discount_by_customer_segment.png)
+![return_and_cancellation_rate_by_category] (return_and_cancellation_rate_by_category.png)
+![product_category_quantity_by_customer_segment_and_age_group] (product_category_quantity_by_customer_segment_and_age_group.png)
+
 
 ## Project Structure
 ```text
