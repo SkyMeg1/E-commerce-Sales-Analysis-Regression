@@ -1,4 +1,3 @@
-# E-commerce-Sales-Analysis-Regression
 # E-Commerce Sales Regression & Return Analysis
 
 Exploratory data analysis and sales prediction on e-commerce transaction data (`clean_final_data.csv`) using Python (`pandas`, `numpy`, `scikit-learn`, `matplotlib`).
