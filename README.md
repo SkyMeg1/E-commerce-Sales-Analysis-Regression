@@ -23,6 +23,9 @@ Exploratory data analysis and sales prediction on e-commerce transaction data (`
 - `![Actual vs. Predicted Sales](images/actual_vs_predicted.png)`
 - `![Return & Cancellation Rate by Category](images/category_return_cancel_rate.png)`
 
+##Graphs
+![Actual vs. Predicted Sales] (actual_vs_predicted_sales.png)
+
 ## Project Structure
 ```text
 ├── analysis.ipynb          # Cleaning, EDA, linear regression, and visualizations
